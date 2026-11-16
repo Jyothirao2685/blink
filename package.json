@@ -1,0 +1,60 @@
+{
+  "name": "blinkhost",
+  "version": "1.0.1",
+  "description": "Deploy static frontend websites temporarily without signing up.",
+  "main": "dist/cli.js",
+  "bin": {
+    "blink": "./dist/cli.js",
+    "blinkhost": "./dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "type": "module",
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "blink",
+    "deploy",
+    "frontend",
+    "static",
+    "temporary",
+    "ephemeral",
+    "cli"
+  ],
+  "author": "Jyothirao",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jyothirao2685/blink.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Jyothirao2685/blink/issues"
+  },
+  "homepage": "https://restrodash.in",
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "boxen": "^8.0.1",
+    "chalk": "^5.4.1",
+    "clipboardy": "^4.0.0",
+    "commander": "^13.1.0",
+    "node-machine-id": "^1.1.12",
+    "ora": "^8.2.0",
+    "prompts": "^2.4.2",
+    "qrcode-terminal": "^0.12.0"
+  },
+  "devDependencies": {
+    "@types/archiver": "^6.0.3",
+    "@types/node": "^22.13.10",
+    "@types/prompts": "^2.4.9",
+    "@types/qrcode-terminal": "^0.12.2",
+    "tsup": "^9.0.0",
+    "typescript": "^5.8.2"
+  },
+  "overrides": {
+    "minimatch": "^11.0.8"
+  }
+}
